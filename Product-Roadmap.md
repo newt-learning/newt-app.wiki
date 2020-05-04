@@ -1,5 +1,6 @@
 # Product Roadmap
- 
+
+## May 2020
 ### Organizing by Topics
 * Allow users to add books (and in the future, other media) into topics, like Computer Science, Biology, etc.
 
@@ -12,13 +13,14 @@
 
 ### Add articles
 
-
 ### Add YouTube videos
-
 
 ### Add links like tutorials, blogposts, interactive website, etc.
 * User should be able to specify the type of link by selecting between different types
 
+***
+
+## June 2020
 ### Add/Link to online courses
 * Should be able to add online courses/programs, or even better, link with them and automatically update progress (will need to connect with particular course provider through API or have some sort of partnership for this)
 
