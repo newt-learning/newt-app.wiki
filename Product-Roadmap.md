@@ -1,26 +1,35 @@
 # Product Roadmap
 
 ## May 2020
-### Organizing by Topics
-* Allow users to add books (and in the future, other media) into topics, like Computer Science, Biology, etc.
+### ~~Organizing by Topics (v0.4.0)~~
+- [x] ~~Allow users to add books (and in the future, other media) into topics, like Computer Science, Biology, etc.~~
 
-### Reading Challenges
+### ~~Reading Challenges (v0.4.5)~~
+- [x] ~~Allow users to create a reading challenge, choosing a number of books they want to read that year.~~
 
-### Advanced book/learning update features
+### Advanced book/learning update features (v0.5)
 * Ability to edit start and finish dates for books (so old books can be added without affecting stats).
 
-### Ability to import shelf data from Goodreads
+### Ability to import shelf data from Goodreads (v.06)
 
-### Add articles
+### Review overall app
+- [ ] Bug fixes
+- [ ] Small improvements
+
+### Plan for 1.0.0 release to iOS App Store and Google Play Store
+
+
+***
+
+## Next Major releases (unordered)
 
 ### Add YouTube videos
+
+### Add articles
 
 ### Add links like tutorials, blogposts, interactive website, etc.
 * User should be able to specify the type of link by selecting between different types
 
-***
-
-## June 2020
 ### Add/Link to online courses
 * Should be able to add online courses/programs, or even better, link with them and automatically update progress (will need to connect with particular course provider through API or have some sort of partnership for this)
 
