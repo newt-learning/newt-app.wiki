@@ -7,8 +7,8 @@
 ### ~~Reading Challenges (v0.4.5)~~
 - [x] ~~Allow users to create a reading challenge, choosing a number of books they want to read that year.~~
 
-### Advanced book/learning update features (v0.5)
-* Ability to edit start and finish dates for books (so old books can be added without affecting stats).
+### ~~Advanced book/learning update features (v0.5)~~
+- [x] ~~Ability to edit start and finish dates for books (so old books can be added without affecting stats).~~
 
 ### Ability to import shelf data from Goodreads (v.06)
 
